@@ -356,6 +356,46 @@ const PROJECTS = [
   },
 
   {
+    id:      "baubles",
+    category: "more",
+    size:     "medium",   // large | medium | small — how much room it gets
+    name:    "Christmas Baubles",
+    tagline: "Christmas baubles with a light inside that all change color together.",
+    tags:    ["esp32", "leds", "3d printing", "wireless"],
+    status:  "built",
+    started: "2026-11",
+    repo:    "",
+    demo:    "",
+    image:   "img/bauble-floor.jpg",
+    photos:  [
+      ["img/bauble-floor.jpg", "Printed baubles, with the parts that go inside"],
+      ["img/bauble-group1.jpg", "Boards, batteries and baubles, ready to put together"],
+      ["img/bauble-group2.jpg", "Putting them together"],
+      ["img/bauble-cad.jpg",   "Cut in half in CAD: the thread, holder and USB-C slot"]
+    ],
+
+    goal:      "I wanted Christmas baubles that light up and all stay in sync, so every one on the tree does the same thing at the same time. [? what gave you the idea?]",
+    firstTry:  "Each bauble has an ESP32 board, a rechargeable battery and one RGB LED inside a 3D printed ball that screws together in the middle. I picked a single plain LED because addressable ones cost more and LED rings need a lot more soldering.\n\nI got one bauble glowing by itself first, then worked on making two of them match.",
+    /* --- problems: as many as it had. what happened, why, how I fixed it. --- */
+    problems: [
+      {
+        title: "The two halves jammed shut",
+        what:  "The first ball I printed took a lot of force to screw together, and then it got stuck.",
+        why:   "The gap between the two screw threads was too small. [? how did you get it open?]",
+        fix:   "The gap got bigger and the thread got deeper. Instead of printing a whole ball every time, I printed just the rings with the thread on them to test the fit."
+      },
+      {
+        title: "Staying in sync used too much battery",
+        what:  "In the first version that synced, every bauble kept its radio on the whole time, which drains the battery quickly.",
+        why:   "",
+        fix:   "Now only the plugged-in hub sends the time all the time. The battery baubles switch their radio on for less than half a second every 15 seconds, check the time, and switch it off again."
+      }
+    ],
+    nowDoes:   "The baubles have eight Christmas effects, like candle, snow, candy cane and sleigh bells. One ESP32 stays plugged in as the hub and runs a web page where you can turn them on and off, pick an effect or choose a color. The rest run on batteries and charge over USB-C. [? how many did you make, and who helped put them together in the photos?]",
+    next:      "[? what would you change for next Christmas?]"
+  },
+
+  {
     id:      "furwell",
     category: "",
     name:    "Furwell",
