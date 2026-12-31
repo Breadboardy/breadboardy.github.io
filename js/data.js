@@ -209,16 +209,16 @@ const PROJECTS = [
     started: "2026-05",                   // first commit: 19 May 2026
     repo:    "NA",                          // github link, or leave ""
     demo:    "NA",                          // video link, or leave ""
-    image:   "img/geedo-face.jpg",        // the one used on the card + at the top of the page
+    image:   "img/geedo-blue-desk.jpg",   // the one used on the card + at the top of the page
     photos:  [
-      ["img/geedo-face.jpg", ""],
+      ["img/geedo-blue-desk.jpg", "On my desk"],
+      ["img/geedo-shuttle.jpg", "With the space shuttle Endeavour"],
+      ["img/geedo-blue-hand.jpg", ""],
+      ["img/geedo-blue-side.jpg", ""],
       ["img/geedo-open.jpg", "Inside: the PCB I designed"],
       ["img/geedo-hand.jpg", "My PCB, with the battery fitted"],
-      ["img/g_geedo_DSC_2126.jpg", ""],
-      ["img/g_geedo_DSC_2129.jpg", ""],
-      ["img/g_geedo_DSC_2131.jpg", ""],
-      ["img/g_geedo_DSC_2135.jpg", ""],
-      ["img/g_geedo_DSC_2138.jpg", ""]
+      ["img/geedo-face.jpg", ""],
+      ["img/g_geedo_DSC_2131.jpg", ""]
     ],
 
     /* --- the six headings. this is the actual writing. --- */
